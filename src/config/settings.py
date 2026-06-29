@@ -20,3 +20,5 @@ DEFAULT_MODEL = "llama-3.3-70b-versatile"
 
 # Default temperature for factual answers.
 DEFAULT_TEMPERATURE = 0.0
+
+EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
