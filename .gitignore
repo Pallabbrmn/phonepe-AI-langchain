@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Chroma Database
+vector_store/
+
+# Uploads
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
