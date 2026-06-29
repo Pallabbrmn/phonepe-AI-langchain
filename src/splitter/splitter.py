@@ -10,13 +10,21 @@ class DocumentSplitter:
 
     def __init__(
         self,
-        chunk_size: int = 1000,
-        chunk_overlap: int = 200
+        chunk_size: int = 300,
+        chunk_overlap: int = 50
     ):
 
         self.splitter = RecursiveCharacterTextSplitter(
             chunk_size=chunk_size,
-            chunk_overlap=chunk_overlap
+            chunk_overlap=chunk_overlap,
+            separators=[
+                "\n\n",
+                "\n",
+                "Transaction ID",
+                "Paid to",
+                "Received from",
+                " "
+            ]
         )
 
     def split_documents(

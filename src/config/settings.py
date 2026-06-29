@@ -26,3 +26,6 @@ EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 VECTOR_DB_PATH = "vector_store"
 
 COLLECTION_NAME = "phonepe_transactions"
+
+RETRIEVER_K = 4
+SEARCH_TYPE = "similarity"
