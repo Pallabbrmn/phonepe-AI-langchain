@@ -22,3 +22,7 @@ DEFAULT_MODEL = "llama-3.3-70b-versatile"
 DEFAULT_TEMPERATURE = 0.0
 
 EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
+
+VECTOR_DB_PATH = "vector_store"
+
+COLLECTION_NAME = "phonepe_transactions"
